@@ -1,7 +1,8 @@
  
   
  <div id="header" align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="250"/>
+  <img width="506" height="508" alt="Neon Hacker and Cyber Dog Animation" src="https://github.com/user-attachments/assets/9404006d-d782-446d-85b5-e9ad4400ab23" />
+
 </div>
 <div id="badges" align="center">
 <a href="https://linkedin.com/in/sandraashipala">
