@@ -1,7 +1,7 @@
  
   
  <div id="header" align="center">
-  <img width="506" height="508" alt="Neon Hacker and Cyber Dog Animation" src="https://github.com/user-attachments/assets/9404006d-d782-446d-85b5-e9ad4400ab23" />
+  <img width="440" height="440" alt="wwwss" src="https://github.com/user-attachments/assets/33c30fdd-6fe7-489b-a00c-d4d8233be03b" />
 
 </div>
 <div id="badges" align="center">
